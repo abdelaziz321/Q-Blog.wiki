@@ -68,6 +68,11 @@ php artisan key:generate
 php artisan serve --port=8000
 ```
 
+11- Start  `Laravel WebSockets`.
+```
+php artisan websockets:serve
+```
+
 \-  make sure the server is running in port `8000` or you have to change the `baseURL` var inside the `admin-panel=>main.js` and the `public site=>plugins/axios.js`.
 
 \- at this point and if there is no errors, we installed our `API` successfully.
